@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796001203802,
+  "lastUpdate": 1796001232496,
   "repoUrl": "https://github.com/ringsaturn/tz-benchmark",
   "entries": {
     "Python Library Benchmark": [
@@ -15928,6 +15928,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.000001142660526981353",
             "extra": "mean: 2.583425201840939 usec\nrounds: 60456"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "3df25c0aa0618844a11c3001555049555c2ddbe5",
+          "message": "Bump rand from 0.10.3 to 0.10.4 in /rust in the dependencies group (#242)\n\nBumps the dependencies group in /rust with 1 update: [rand](https://github.com/rust-random/rand).\n\n\nUpdates `rand` from 0.10.3 to 0.10.4\n- [Release notes](https://github.com/rust-random/rand/releases)\n- [Changelog](https://github.com/rust-random/rand/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/rust-random/rand/compare/0.10.3...0.10.4)\n\n---\nupdated-dependencies:\n- dependency-name: rand\n  dependency-version: 0.10.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dependencies\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-21T02:31:56Z",
+          "url": "https://github.com/ringsaturn/tz-benchmark/commit/3df25c0aa0618844a11c3001555049555c2ddbe5"
+        },
+        "date": 1796001231775,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tz_test.py::test_timezonefinder_random_city",
+            "value": 302363.6081690041,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021781377758364114",
+            "extra": "mean: 3.307276315610894 usec\nrounds: 10032"
+          },
+          {
+            "name": "tz_test.py::test_timezonefinder_random_edge_city",
+            "value": 173304.4488246435,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002351839506814567",
+            "extra": "mean: 5.770192322136177 usec\nrounds: 34489"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_cities",
+            "value": 777122.2689122377,
+            "unit": "iter/sec",
+            "range": "stddev: 7.302700547587276e-7",
+            "extra": "mean: 1.2867987960243776 usec\nrounds: 43195"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_edge_cities",
+            "value": 514775.30428150576,
+            "unit": "iter/sec",
+            "range": "stddev: 7.199508835259291e-7",
+            "extra": "mean: 1.9425951316676768 usec\nrounds: 92929"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_cities",
+            "value": 663298.0494408957,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000010170443803622167",
+            "extra": "mean: 1.5076178813474812 usec\nrounds: 39069"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_edge_cities",
+            "value": 348272.5789392264,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000011538848951717838",
+            "extra": "mean: 2.8713141960409696 usec\nrounds: 51000"
           }
         ]
       }
