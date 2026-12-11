@@ -1,7 +1,7 @@
 series	n	mean_us	median_us	max_us
-tzfpy_random	20000	0.802	0.667	7.667
-timezonefinder_random	20000	1.627	1.166	35.708
-tzfpy_edge	20000	0.944	0.875	6.834
-timezonefinder_edge	20000	2.511	2.625	13.542
-tzfpy_full_random	20000	0.788	0.667	4.500
-tzfpy_full_edge	20000	1.217	1.125	5.583
+tzfpy_random	20000	0.636	0.541	8.792
+timezonefinder_random	20000	1.286	0.958	11.750
+tzfpy_edge	20000	0.825	0.708	7.375
+timezonefinder_edge	20000	2.377	2.542	10.708
+tzfpy_full_random	20000	0.743	0.666	4.250
+tzfpy_full_edge	20000	1.185	1.084	6.042

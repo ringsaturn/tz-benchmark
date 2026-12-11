@@ -1,9 +1,9 @@
 label	random_ns	edge_ns
-tz-search	116	119
-tzf-rs Default	227	506
-tzf-rs Embedded	334	691
-rtz NED	484	819
-rtz OSM	1666	3581
-spatialtime NED	168360	169323
-zone detect	474796	548431
-spatialtime OSM	5976825	6651121
+tz-search	97	114
+tzf-rs Default	125	345
+tzf-rs Embedded	280	665
+rtz NED	375	747
+rtz OSM	1506	3020
+spatialtime NED	125874	124885
+zone detect	429356	495065
+spatialtime OSM	4148163	4161725

@@ -29,8 +29,8 @@ Files:
 
 Parameters:
 
-- Go snapshot: `snapshot/2026-10-11-42a02ff1b95e589cb1b8b4558299ef29d3a5a78e`
-- Rust snapshot: `snapshot/2026-10-11-42a02ff1b95e589cb1b8b4558299ef29d3a5a78e`
+- Go snapshot: `snapshot/2026-12-12-62f27e8f4814fc456c33f28da2342573d119c718`
+- Rust snapshot: `snapshot/2026-12-12-62f27e8f4814fc456c33f28da2342573d119c718`
 - Python samples per series: `20000`
 - Python warmup queries per series: `1000`
 - Python random seed: `20260707`

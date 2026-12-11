@@ -1,8 +1,8 @@
 label	random_ns	edge_ns
-timezonemapper	233	197
-latlong	300	306
-tzf Default	764	1251
-tzf Embedded	1301	2793
-tzf Full	1038	1429
-localtimezone	2143	1301
-go-tz	96442	82577
+timezonemapper	97	81
+latlong	107	112
+tzf Default	189	308
+tzf Embedded	519	1161
+tzf Full	201	347
+localtimezone	732	529
+go-tz	53992	40967
