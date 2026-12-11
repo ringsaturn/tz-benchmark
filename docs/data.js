@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796605967750,
+  "lastUpdate": 1796975438605,
   "repoUrl": "https://github.com/ringsaturn/tz-benchmark",
   "entries": {
     "Python Library Benchmark": [
@@ -16056,6 +16056,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000011223210648192928",
             "extra": "mean: 2.705669384855333 usec\nrounds: 27101"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ringsaturn.me@gmail.com",
+            "name": "Han Xiao",
+            "username": "ringsaturn"
+          },
+          "committer": {
+            "email": "ringsaturn.me@gmail.com",
+            "name": "Han Xiao",
+            "username": "ringsaturn"
+          },
+          "distinct": true,
+          "id": "468fed722b9ca909d65831651850de8a44c3d4b2",
+          "message": "Pin tzf 2.3.1 / tzf-rs 2.3.1 (tzf-dist 0.0.2026-f-fix1)\n\ntzf-dist 0.0.2026-f-fix1 is upstream release 2026f built with the\ncorrected pipeline. The Python pins stay at tzfpy 2.1.2, and the\nsnapshot and figures are still the ones taken with the earlier pins.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01E5VqihGFJTcb9xRJ6CWGVr",
+          "timestamp": "2026-12-11T16:50:08+09:00",
+          "tree_id": "8427be1e7435e8ef9415bac794f131c346102cdd",
+          "url": "https://github.com/ringsaturn/tz-benchmark/commit/468fed722b9ca909d65831651850de8a44c3d4b2"
+        },
+        "date": 1796975438113,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tz_test.py::test_timezonefinder_random_city",
+            "value": 363878.99745086674,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002059391601238611",
+            "extra": "mean: 2.7481663052977563 usec\nrounds: 12453"
+          },
+          {
+            "name": "tz_test.py::test_timezonefinder_random_edge_city",
+            "value": 225748.30955653006,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000018940718908626066",
+            "extra": "mean: 4.429712018506114 usec\nrounds: 21675"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_cities",
+            "value": 844955.3757646324,
+            "unit": "iter/sec",
+            "range": "stddev: 7.452459480814229e-7",
+            "extra": "mean: 1.1834944527041584 usec\nrounds: 47050"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_edge_cities",
+            "value": 594600.4145299353,
+            "unit": "iter/sec",
+            "range": "stddev: 8.51214925171985e-7",
+            "extra": "mean: 1.68180172022005 usec\nrounds: 90221"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_cities",
+            "value": 795215.4188204219,
+            "unit": "iter/sec",
+            "range": "stddev: 8.541762737747327e-7",
+            "extra": "mean: 1.257520888469874 usec\nrounds: 40429"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_edge_cities",
+            "value": 435181.1234153992,
+            "unit": "iter/sec",
+            "range": "stddev: 9.669747428069696e-7",
+            "extra": "mean: 2.2978937876527716 usec\nrounds: 52621"
           }
         ]
       }
