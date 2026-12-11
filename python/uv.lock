@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.14.*"
 conflicts = [[
     { package = "tz-benchmark", group = "full" },
@@ -153,7 +153,7 @@ name = "pytest"
 version = "9.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-12-tz-benchmark-full' and extra == 'group-12-tz-benchmark-lite')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -233,6 +233,7 @@ wheels = [
 name = "tz-benchmark"
 version = "0.1.0"
 source = { virtual = "." }
+default-groups = ["lite"]
 dependencies = [
     { name = "citiespy" },
     { name = "pytest" },
@@ -243,10 +244,10 @@ dependencies = [
 
 [package.dev-dependencies]
 full = [
-    { name = "tzfpy", version = "2.1.2+full", source = { registry = "https://ringsaturn.github.io/tzfpy/full/simple/" } },
+    { name = "tzfpy", version = "2.2.0+full", source = { registry = "https://ringsaturn.github.io/tzfpy/full/simple/" } },
 ]
 lite = [
-    { name = "tzfpy", version = "2.1.2", source = { registry = "https://ringsaturn.github.io/tzfpy/simple/" } },
+    { name = "tzfpy", version = "2.2.0", source = { registry = "https://ringsaturn.github.io/tzfpy/simple/" } },
 ]
 
 [package.metadata]
@@ -259,51 +260,51 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-full = [{ name = "tzfpy", specifier = "==2.1.2+full", index = "https://ringsaturn.github.io/tzfpy/full/simple/", conflict = { package = "tz-benchmark", group = "full" } }]
-lite = [{ name = "tzfpy", specifier = "==2.1.2", index = "https://ringsaturn.github.io/tzfpy/simple/", conflict = { package = "tz-benchmark", group = "lite" } }]
+full = [{ name = "tzfpy", specifier = "==2.2.0+full", index = "https://ringsaturn.github.io/tzfpy/full/simple/", conflict = { package = "tz-benchmark", group = "full" } }]
+lite = [{ name = "tzfpy", specifier = "==2.2.0", index = "https://ringsaturn.github.io/tzfpy/simple/", conflict = { package = "tz-benchmark", group = "lite" } }]
 
 [[package]]
 name = "tzfpy"
-version = "2.1.2"
+version = "2.2.0"
 source = { registry = "https://ringsaturn.github.io/tzfpy/simple/" }
-sdist = { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2.tar.gz", hash = "sha256:511c954f4a4105a34d313855b551386dbb549962616971d1f2d1b774938afc35" }
+sdist = { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0.tar.gz", hash = "sha256:782a47224e987aab83e22680a2857fae6bb38a4e2721d939cc6309ef38657c05" }
 wheels = [
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:642bb17b7ba90c96a881a2c1698e2696988d413ba42e4cf2dec61fea284fbc87" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:63c002eee6869b4c5945d29aa835cf6eecd31ccab193635a287e12e04e853211" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:9337ccab4cdfa7a09cc1e924851591365eac6858d56120a4dccdd02653f93eb4" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:345bbececc5fa630d7c40e3f2eab82cc14e7229bfad1dd7603936c9950aa9a4c" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:906a69fe9a9821ff2a2cff33e51cef08f0bfb95ea80891437fa4a254f497ed16" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:01f05f4802827c5c6184fe91243731b965792f51c9bed1f029e8face52e6ab08" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-musllinux_1_2_armv7l.whl", hash = "sha256:77edd6d0fa4c247370e988b7dffa3e8cba623b7c400bcc3759abb9696b72e6b7" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:84e1759f5c703d8e36ca6ef17e8bcb047796a751202d4f4827dfc02069f145e3" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-pyemscripten_2026_0_wasm32.whl", hash = "sha256:046c1f922ebab6595c51eedd95fec7bc2290c3595895add7067d0380c41d1f1b" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-win32.whl", hash = "sha256:6b75a44e7e6f1b6e5b1a6a099ecbbde8c7f0d626266f224da4b331799f4fd095" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-win_amd64.whl", hash = "sha256:0e33878fca9ac716eb9b53cb8849df0f548e2b7a9496410fc0edbac1cc88be7b" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp310-abi3-win_arm64.whl", hash = "sha256:425a306e6a0c1cac010aa8b6dc10a637e2df455f4adcec2d614c1b4c9a01a3e1" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:35cbc7a59a389cbb2cf648af575cb7904e2ab3c6d8d45b0b1ee169cde75de6f4" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:aa4501e046872fcf8569ca8f0fd9be65b1e752a82492a7f668e0f7c05470e8db" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:6fa570d661617fe855ff5d125398375d0cc1dd557ec9728c7aa0b2464834ed30" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:a1a593c456e47558a90133c1165e08c4fe7deb25ec231b278bc3fcbacf78061c" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:3b06a6b34b37101ab7dc9738069642f88f8de87301435b6616d2d742b256dae0" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:9733d3ef61a59fda744b800bf5d29b337076f2a7e0a2a0386ca8a756edb9e8e9" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-musllinux_1_2_armv7l.whl", hash = "sha256:c5933f65633e85a7a6544f4833bd756b7d701b27acaafaf0c7d8295620aa7131" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:28bb3b23975d841cce2ee548d183dad61cb49e361043dae037ed9f058d2f006d" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-win32.whl", hash = "sha256:55cf0e4987fde63ecb0b1ccb1ab6e64898a57c2f1ddfe5c10c95e2d87a7c10e5" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-win_amd64.whl", hash = "sha256:81d6f0b5623d204a9137767d0e09f1ae7f9f363ac004ca1d912f87c84300e186" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2-cp314-cp314t-win_arm64.whl", hash = "sha256:d072569202dbd4f3811317201cc887d7f306371dcab511287d1a1452c5994efd" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-macosx_10_12_x86_64.whl", hash = "sha256:fcb6048c3615d3b074a97b2ac27154ac7eeafe6e32eb4f4289010d7a05bc9909" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:45557bdc0d7ae668ffa3d5d80679ce746c49eb98190662cf0779ee97e303a18f" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:8fa8a22541a3f123cbbb98f417ccbfe5e25bff1a3864f02a14bd0574af8bbeb7" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:854fe34c12d381371f5d2ee05c50c0ed36d22a25beb5fdbf291d37c01bb90814" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:0fe22e850869daecd82d351a1a3659eb4cf972ccbeffc3aa1b44389e37130b4d" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:973e84cb9438561fe12d52c885463f2fe3516b716fcff6c9d8c364853e5afc8c" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-musllinux_1_2_armv7l.whl", hash = "sha256:07c80b083259202207a0dc0712459125a7c5eadaaf124d00c4f838883c22f74e" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:37c242268e38d3628a7181e264d17567590912db8e13c5483a5e32f3da105a46" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-pyemscripten_2026_0_wasm32.whl", hash = "sha256:691479b33d597f059e8761ec0a651f7f1234a988e4fabbc25b40afafe6b29881" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-win32.whl", hash = "sha256:f5639fe7be9c1617447f337b31c64b5778c39febf5ee02f56f701b0c2bfc40cb" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-win_amd64.whl", hash = "sha256:d4f67609be2407d8e9a8767f3cd64ac744321977c0f066b23418d22352a3c296" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp311-abi3-win_arm64.whl", hash = "sha256:ab273ded4bdc2fb61f37c7d8d6304b04903aad6b1ec23065c56426112e203ce5" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:3b897da1b7489afb19850afc935e626da6cf7edecf4327ff9a30e26848c7dc18" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:93aa0132a3d56c76f2b3b4d1328e14bce81c55b1e644316472b6096cd35313cd" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:75a6215eeb952a2e79b51af4f5b6bf20e7f400b3d06a36a4ff5ce5becc1077d3" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:b7f2ee7fc99fb382196adf0c12bdec9164e2c73bd4724e308bf700814c3bb44a" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:908c0a960bd917ffccb2b20da4acae867e99437d8c48dbcfd804829397fad144" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:270826e538ceae590c6511e0c291318110e89afa3fc1b383c4aa079e3b27577a" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-musllinux_1_2_armv7l.whl", hash = "sha256:b2faa8ed57ec84ba6351c60726340ea5d2979ba5033791cc5d2df29feecfd8c9" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:180f67334d543635f863009881d84e23281e766fe6405ac8448020f492c5f262" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-win32.whl", hash = "sha256:ec53a21ae8de26e8e2ab9cf8d56501ad8193d0c255e16cd886d31c43fffb38ec" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-win_amd64.whl", hash = "sha256:a7db70eb8e7e51dcaa34198d87802d4af6faa88534ff562138ccaca39cb90a1b" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0-cp314-cp314t-win_arm64.whl", hash = "sha256:c7ea1464bf5d9067da2e247f80617bd1668c1d3024cdc0183f12168c1f76dd6b" },
 ]
 
 [[package]]
 name = "tzfpy"
-version = "2.1.2+full"
+version = "2.2.0+full"
 source = { registry = "https://ringsaturn.github.io/tzfpy/full/simple/" }
 wheels = [
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:9d17f9cee60b6b61ec3a2d7015920ad0a013006d5382b787d36224613a66f3f5" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:a82584a32634d63de0c0b802ea188fa6adad90da8a1dbf8472373f7888b432a4" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:fa4d4a6b23e21678013ab09507314fc62e6bb4f405c4b97be9414549b482cd36" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:10cd7b1dff04ffa1bc2bf6ccbb0ce6f89ba487a742d92f5162d70dbfee955356" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:929c84cfcbb8c239e3663827c75f04cbcdd15e22c2b7226da0cf9ff6107466dd" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:9dab21bf8e431b000a060aa9050cb0250653dfc851ed54102efa2402401320dc" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-win_amd64.whl", hash = "sha256:3f2b19536e382a63731f64fa6594cea188fa974a75002c5160c5cb32cf924067" },
-    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.1.2/tzfpy-2.1.2%2Bfull-cp310-abi3-win_arm64.whl", hash = "sha256:3620ae2aa6ee193091ecfc26c84aad0166a3a69fd9e76103551f389e53b8ef45" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-macosx_10_12_x86_64.whl", hash = "sha256:dc8d65d91eee8e02cffd9c2115970513c9ab46bee5ff6b5e8f1a0755e257a0e8" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:b3b211921562c3a177085fa24ad88d8a31bc09125a369d35de77f8878a273a93" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:913134ccab81b09dd857dab220bddcd6ff08f61afbe7516e31b5a6e5dc570210" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:cd3bde87fcf9afe9c2b168c5612a223ae2d7915e262f2f3e05ee3e6a508544ca" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:253485e4bed4ce036fe475785ca1841c86d1080d681dad072e8f6a27a744f50a" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:cd1d81680e9ae29991d4c711876fb448a01664551b662ad3d8295a045e8bc240" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-win_amd64.whl", hash = "sha256:8ace33ae452ecb0eac7de737104b3864013b1b6003884ef5e5288e3998ce8881" },
+    { url = "https://github.com/ringsaturn/tzfpy/releases/download/v2.2.0/tzfpy-2.2.0%2Bfull-cp311-abi3-win_arm64.whl", hash = "sha256:4247b62f8cd3a7248f1bf5694f0bcec783c241a54f5103f96421e38b08288b3a" },
 ]
