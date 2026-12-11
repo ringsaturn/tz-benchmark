@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797004341178,
+  "lastUpdate": 1797004374458,
   "repoUrl": "https://github.com/ringsaturn/tz-benchmark",
   "entries": {
     "Python Library Benchmark": [
@@ -16122,6 +16122,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 9.669747428069696e-7",
             "extra": "mean: 2.2978937876527716 usec\nrounds: 52621"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ringsaturn.me@gmail.com",
+            "name": "Han Xiao",
+            "username": "ringsaturn"
+          },
+          "committer": {
+            "email": "ringsaturn.me@gmail.com",
+            "name": "Han Xiao",
+            "username": "ringsaturn"
+          },
+          "distinct": true,
+          "id": "a7d430024b743be447010ad604209ab3de6baf1a",
+          "message": "Regenerate README and figure data from the 2026-12-12 snapshot (tzf 2.3.1, tzf-dist 2026f-fix1)\n\nThe snapshot ran with tzf 2.3.1, tzf-rs 2.3.1 and tzfpy 2.2.0, all on\ntzf-dist 0.0.2026-f-fix1.\n\nThe Go and Rust bar data now read the 2026-12-12 snapshot; they still\nread the 2026-10-11 one, because the default paths in\ngenerate_figure_data.py were not moved for the 2026-11-01 snapshot.\nThe README showed the 2026-09-11 results and now shows this snapshot.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01E5VqihGFJTcb9xRJ6CWGVr",
+          "timestamp": "2026-12-12T00:49:00+09:00",
+          "tree_id": "b84705f3e29676a96f21d0a65dfac894090c03d9",
+          "url": "https://github.com/ringsaturn/tz-benchmark/commit/a7d430024b743be447010ad604209ab3de6baf1a"
+        },
+        "date": 1797004373709,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tz_test.py::test_timezonefinder_random_city",
+            "value": 349644.6517018386,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000018837883088983418",
+            "extra": "mean: 2.860046607699166 usec\nrounds: 11393"
+          },
+          {
+            "name": "tz_test.py::test_timezonefinder_random_edge_city",
+            "value": 206758.50170673218,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000019600581077886595",
+            "extra": "mean: 4.83656048842145 usec\nrounds: 31039"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_cities",
+            "value": 940531.4165927576,
+            "unit": "iter/sec",
+            "range": "stddev: 6.674608014506392e-7",
+            "extra": "mean: 1.0632287049194784 usec\nrounds: 37638"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_edge_cities",
+            "value": 748378.3358933388,
+            "unit": "iter/sec",
+            "range": "stddev: 6.046385051899807e-7",
+            "extra": "mean: 1.336222538839664 usec\nrounds: 108062"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_cities",
+            "value": 795068.1764359166,
+            "unit": "iter/sec",
+            "range": "stddev: 8.201932138581123e-7",
+            "extra": "mean: 1.2577537746294154 usec\nrounds: 35037"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_edge_cities",
+            "value": 451628.16996946343,
+            "unit": "iter/sec",
+            "range": "stddev: 8.377010557796234e-7",
+            "extra": "mean: 2.2142108630372066 usec\nrounds: 62524"
           }
         ]
       }
