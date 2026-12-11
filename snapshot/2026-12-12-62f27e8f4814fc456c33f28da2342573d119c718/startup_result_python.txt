@@ -1,0 +1,5 @@
+startup cost per candidate (fresh interpreter per sample, best/median of 7, ms)
+tzfpy (DefaultFinder)            import=    0.8  construct=    0.0  first_call=   11.3  total_best=   12.1  total_median=   12.4  (median import=0.8 construct=0.0 first_call=11.6)  (ms)
+timezonefinder                   import=   42.4  construct=   11.6  first_call=    0.0  total_best=   54.0  total_median=   54.7  (median import=42.8 construct=11.8 first_call=0.0)  (ms)
+startup cost per candidate (fresh interpreter per sample, best/median of 7, ms)
+tzfpy+full (EmbeddedFinder)      import=    0.7  construct=    0.0  first_call=    8.6  total_best=    9.4  total_median=    9.4  (median import=0.7 construct=0.0 first_call=8.6)  (ms)

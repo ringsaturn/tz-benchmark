@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.0, pytest-9.1.1, pluggy-1.5.0
+benchmark: 5.2.3 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+rootdir: /Users/ringsaturn/Projects/tz-benchmark/python
+configfile: pyproject.toml
+plugins: benchmark-5.2.3, pretty-1.3.0
+collected 6 items
+
+tz_test.py ....ss                                                        [100%]
+
+
+------------------------------------------------------------------------------------------------------ benchmark: 4 tests -----------------------------------------------------------------------------------------------------
+Name (time in ns)                             Min                    Max                  Mean              StdDev                Median                   IQR             Outliers  OPS (Kops/s)            Rounds  Iterations
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+test_tzfpy_random_edge_cities            290.8055 (1.0)      12,791.9484 (1.0)        708.1439 (1.21)     304.9381 (1.0)        625.1503 (1.25)       251.2243 (1.50)    14426;6839    1,412.1423 (0.83)     128354           1
+test_tzfpy_random_cities                 291.0383 (1.00)     16,042.0313 (1.25)       586.1998 (1.0)      477.3660 (1.57)       499.8874 (1.0)        166.9396 (1.0)      4409;8395    1,705.9029 (1.0)       81360           1
+test_timezonefinder_random_city          790.9257 (2.72)     57,500.0886 (4.50)     1,505.9423 (2.57)     999.2270 (3.28)     1,166.0159 (2.33)       209.0819 (1.25)     2262;2736      664.0361 (0.39)      15356           1
+test_timezonefinder_random_edge_city     791.1585 (2.72)     24,375.0401 (1.91)     2,496.4059 (4.26)     989.8979 (3.25)     2,667.0750 (5.34)     1,250.0677 (7.49)     21899;795      400.5759 (0.23)      65575           1
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Legend:
+  Outliers: 1 Standard Deviation from Mean; 1.5 IQR (InterQuartile Range) from 1st Quartile and 3rd Quartile.
+  OPS: Operations Per Second, computed as 1 / Mean
+Results (1.67s):
+         4 passed
+         2 skipped
+============================= test session starts ==============================
+platform darwin -- Python 3.14.0, pytest-9.1.1, pluggy-1.5.0
+benchmark: 5.2.3 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+rootdir: /Users/ringsaturn/Projects/tz-benchmark/python
+configfile: pyproject.toml
+plugins: benchmark-5.2.3, pretty-1.3.0
+collected 6 items / 4 deselected / 2 selected
+
+tz_test.py ..                                                            [100%]
+
+
+---------------------------------------------------------------------------------------------------- benchmark: 2 tests ---------------------------------------------------------------------------------------------------
+Name (time in ns)                           Min                    Max                  Mean              StdDev                Median                 IQR             Outliers  OPS (Kops/s)            Rounds  Iterations
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+test_tzfpy_full_random_cities          332.9478 (1.0)       8,958.1590 (1.0)        797.1688 (1.0)      405.2772 (1.22)       667.0598 (1.0)      250.9914 (1.0)      6300;5403    1,254.4395 (1.0)       47808           1
+test_tzfpy_full_random_edge_cities     542.0297 (1.63)     12,042.0009 (1.34)     1,151.6971 (1.44)     332.1591 (1.0)      1,082.8953 (1.62)     375.0902 (1.49)    25027;4407      868.2838 (0.69)     110083           1
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Legend:
+  Outliers: 1 Standard Deviation from Mean; 1.5 IQR (InterQuartile Range) from 1st Quartile and 3rd Quartile.
+  OPS: Operations Per Second, computed as 1 / Mean
+Results (1.41s):
+         2 passed
+         4 deselected

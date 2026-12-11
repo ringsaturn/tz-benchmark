@@ -1,0 +1,14 @@
+throughput scaling per candidate (shared instance, random world cities, 1 s budget per row, wall us per query; GIL enabled, cpu_count=16)
+tzfpy (DefaultFinder)        threads= 1  us_per_op=    0.372  ops_per_s=     2689204  scaling=  1.00x
+tzfpy (DefaultFinder)        threads= 2  us_per_op=    0.378  ops_per_s=     2644817  scaling=  0.98x
+tzfpy (DefaultFinder)        threads= 4  us_per_op=    0.370  ops_per_s=     2703962  scaling=  1.01x
+tzfpy (DefaultFinder)        threads= 8  us_per_op=    0.395  ops_per_s=     2529494  scaling=  0.94x
+timezonefinder               threads= 1  us_per_op=    1.208  ops_per_s=      827973  scaling=  1.00x
+timezonefinder               threads= 2  us_per_op=    1.653  ops_per_s=      604954  scaling=  0.73x
+timezonefinder               threads= 4  us_per_op=    1.736  ops_per_s=      576153  scaling=  0.70x
+timezonefinder               threads= 8  us_per_op=    1.765  ops_per_s=      566665  scaling=  0.68x
+throughput scaling per candidate (shared instance, random world cities, 1 s budget per row, wall us per query; GIL enabled, cpu_count=16)
+tzfpy+full (EmbeddedFinder)  threads= 1  us_per_op=    0.559  ops_per_s=     1790314  scaling=  1.00x
+tzfpy+full (EmbeddedFinder)  threads= 2  us_per_op=    0.551  ops_per_s=     1814930  scaling=  1.01x
+tzfpy+full (EmbeddedFinder)  threads= 4  us_per_op=    0.552  ops_per_s=     1811298  scaling=  1.01x
+tzfpy+full (EmbeddedFinder)  threads= 8  us_per_op=    0.566  ops_per_s=     1767654  scaling=  0.99x

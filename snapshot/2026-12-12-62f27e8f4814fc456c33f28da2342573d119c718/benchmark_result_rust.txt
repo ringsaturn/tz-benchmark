@@ -1,0 +1,21 @@
+
+running 16 tests
+test benches_tz_crates::bench_rtz_get_timezone_ned_random_city      ... bench:         375.09 ns/iter (+/- 32.60)
+test benches_tz_crates::bench_rtz_get_timezone_ned_random_edge_city ... bench:         746.82 ns/iter (+/- 24.77)
+test benches_tz_crates::bench_rtz_get_timezone_osm_random_city      ... bench:       1,505.89 ns/iter (+/- 92.46)
+test benches_tz_crates::bench_rtz_get_timezone_osm_random_edge_city ... bench:       3,020.44 ns/iter (+/- 123.39)
+test benches_tz_crates::bench_spatialtime_ned                       ... bench:     125,873.57 ns/iter (+/- 11,487.03)
+test benches_tz_crates::bench_spatialtime_ned_random_edge_city      ... bench:     124,885.42 ns/iter (+/- 8,717.56)
+test benches_tz_crates::bench_spatialtime_osm                       ... bench:   4,148,162.50 ns/iter (+/- 2,315,173.92)
+test benches_tz_crates::bench_spatialtime_osm_random_edge_city      ... bench:   4,161,725.00 ns/iter (+/- 1,956,048.74)
+test benches_tz_crates::bench_tz_search_lookup_random_city          ... bench:          97.09 ns/iter (+/- 3.22)
+test benches_tz_crates::bench_tz_search_lookup_random_edge_city     ... bench:         114.11 ns/iter (+/- 3.23)
+test benches_tz_crates::bench_tzf_default_finder_random_city        ... bench:         124.60 ns/iter (+/- 8.72)
+test benches_tz_crates::bench_tzf_default_finder_random_edge_city   ... bench:         345.08 ns/iter (+/- 32.00)
+test benches_tz_crates::bench_tzf_embedded_finder_random_city       ... bench:         280.10 ns/iter (+/- 12.29)
+test benches_tz_crates::bench_tzf_embedded_finder_random_edge_city  ... bench:         665.09 ns/iter (+/- 8.70)
+test benches_tz_crates::bench_zone_detect_random_city               ... bench:     429,355.73 ns/iter (+/- 121,293.68)
+test benches_tz_crates::bench_zone_detect_random_edge_city          ... bench:     495,065.28 ns/iter (+/- 140,636.53)
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 16 measured; 0 filtered out; finished in 54.66s
+

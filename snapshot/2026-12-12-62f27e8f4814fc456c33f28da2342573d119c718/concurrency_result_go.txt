@@ -1,0 +1,43 @@
+throughput scaling per candidate (shared instance, random world cities, 1s budget per row, wall ns per query; NumCPU=16)
+tzf DefaultFinder    threads= 1  ns_per_op=     167.4  ops_per_s=     5973569  scaling=  1.00x
+tzf DefaultFinder    threads= 2  ns_per_op=      81.8  ops_per_s=    12231161  scaling=  2.05x
+tzf DefaultFinder    threads= 4  ns_per_op=      42.0  ops_per_s=    23788456  scaling=  3.98x
+tzf DefaultFinder    threads= 8  ns_per_op=      22.4  ops_per_s=    44654472  scaling=  7.48x
+tzf DefaultFinder    threads=12  ns_per_op=      16.0  ops_per_s=    62547647  scaling= 10.47x
+tzf DefaultFinder    threads=16  ns_per_op=      14.0  ops_per_s=    71425017  scaling= 11.96x
+tzf EmbeddedFinder   threads= 1  ns_per_op=     536.2  ops_per_s=     1864966  scaling=  1.00x
+tzf EmbeddedFinder   threads= 2  ns_per_op=     260.9  ops_per_s=     3833421  scaling=  2.06x
+tzf EmbeddedFinder   threads= 4  ns_per_op=     131.1  ops_per_s=     7629474  scaling=  4.09x
+tzf EmbeddedFinder   threads= 8  ns_per_op=      65.4  ops_per_s=    15295351  scaling=  8.20x
+tzf EmbeddedFinder   threads=12  ns_per_op=      43.6  ops_per_s=    22937358  scaling= 12.30x
+tzf EmbeddedFinder   threads=16  ns_per_op=      37.8  ops_per_s=    26432371  scaling= 14.17x
+tzf FullFinder       threads= 1  ns_per_op=     186.8  ops_per_s=     5352929  scaling=  1.00x
+tzf FullFinder       threads= 2  ns_per_op=      94.4  ops_per_s=    10597173  scaling=  1.98x
+tzf FullFinder       threads= 4  ns_per_op=      47.8  ops_per_s=    20919432  scaling=  3.91x
+tzf FullFinder       threads= 8  ns_per_op=      26.3  ops_per_s=    38012652  scaling=  7.10x
+tzf FullFinder       threads=12  ns_per_op=      17.9  ops_per_s=    55915656  scaling= 10.45x
+tzf FullFinder       threads=16  ns_per_op=      15.1  ops_per_s=    66145709  scaling= 12.36x
+latlong              threads= 1  ns_per_op=     102.1  ops_per_s=     9794168  scaling=  1.00x
+latlong              threads= 2  ns_per_op=      51.8  ops_per_s=    19302952  scaling=  1.97x
+latlong              threads= 4  ns_per_op=      26.4  ops_per_s=    37851522  scaling=  3.86x
+latlong              threads= 8  ns_per_op=      13.1  ops_per_s=    76458814  scaling=  7.81x
+latlong              threads=12  ns_per_op=       8.7  ops_per_s=   114807855  scaling= 11.72x
+latlong              threads=16  ns_per_op=       7.8  ops_per_s=   127537248  scaling= 13.02x
+timezonemapper       threads= 1  ns_per_op=      87.1  ops_per_s=    11478835  scaling=  1.00x
+timezonemapper       threads= 2  ns_per_op=      44.8  ops_per_s=    22307604  scaling=  1.94x
+timezonemapper       threads= 4  ns_per_op=      21.9  ops_per_s=    45571416  scaling=  3.97x
+timezonemapper       threads= 8  ns_per_op=      11.0  ops_per_s=    90667928  scaling=  7.90x
+timezonemapper       threads=12  ns_per_op=       7.3  ops_per_s=   137915914  scaling= 12.01x
+timezonemapper       threads=16  ns_per_op=       6.4  ops_per_s=   155559812  scaling= 13.55x
+localtimezone        threads= 1  ns_per_op=     760.6  ops_per_s=     1314838  scaling=  1.00x
+localtimezone        threads= 2  ns_per_op=     370.5  ops_per_s=     2698980  scaling=  2.05x
+localtimezone        threads= 4  ns_per_op=     188.8  ops_per_s=     5296152  scaling=  4.03x
+localtimezone        threads= 8  ns_per_op=      94.7  ops_per_s=    10556183  scaling=  8.03x
+localtimezone        threads=12  ns_per_op=      63.7  ops_per_s=    15692380  scaling= 11.93x
+localtimezone        threads=16  ns_per_op=      55.5  ops_per_s=    18011725  scaling= 13.70x
+go-tz                threads= 1  ns_per_op=   54269.7  ops_per_s=       18426  scaling=  1.00x
+go-tz                threads= 2  ns_per_op=   27539.9  ops_per_s=       36311  scaling=  1.97x
+go-tz                threads= 4  ns_per_op=   14156.9  ops_per_s=       70637  scaling=  3.83x
+go-tz                threads= 8  ns_per_op=    7009.4  ops_per_s=      142665  scaling=  7.74x
+go-tz                threads=12  ns_per_op=    4958.7  ops_per_s=      201667  scaling= 10.94x
+go-tz                threads=16  ns_per_op=    4282.4  ops_per_s=      233515  scaling= 12.67x

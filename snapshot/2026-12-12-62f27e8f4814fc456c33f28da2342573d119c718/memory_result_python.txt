@@ -1,0 +1,6 @@
+memory footprint per candidate (isolated child process, RSS in MiB)
+(python interpreter floor)       baseline=   22.4  init_peak=   22.4  live=    n/a  rss_load=   22.4  rss_loop=   22.4  peak=   22.4  delta=    0.0  (MiB)
+timezonefinder                   baseline=   22.5  init_peak=   75.1  live=    n/a  rss_load=   75.1  rss_loop=   75.1  peak=   75.1  delta=   52.7  (MiB)
+tzfpy (DefaultFinder)            baseline=   22.3  init_peak=   56.2  live=    n/a  rss_load=   56.2  rss_loop=   56.2  peak=   56.2  delta=   33.9  (MiB)
+memory footprint per candidate (isolated child process, RSS in MiB)
+tzfpy+full (EmbeddedFinder)      baseline=   22.3  init_peak=   37.3  live=    n/a  rss_load=   37.3  rss_loop=   37.4  peak=   37.4  delta=   15.0  (MiB)

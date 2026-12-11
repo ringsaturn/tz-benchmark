@@ -1,0 +1,5 @@
+startup cost per finder (best/median of 7 builds, ms; 16 cores vs 1 core)
+DefaultFinder (lite .tzm, aliased)     open_best=    9.41  open_median=    9.85  one_core_best=   26.78  one_core_median=   27.19  alloc_mib=   33.9  allocs=   14955  (ms)
+expanded (lite .tzb)                   open_best=   13.81  open_median=   14.00  one_core_best=   32.32  one_core_median=   32.40  alloc_mib=   51.4  allocs=   84137  (ms)
+EmbeddedFinder (lite .tzb, in place)   open_best=    1.22  open_median=    1.25  one_core_best=    1.24  one_core_median=    1.25  alloc_mib=    0.0  allocs=     516  (ms)
+FullFinder (full .tzb, expanded)       open_best=   59.92  open_median=   60.59  one_core_best=  194.56  one_core_median=  197.61  alloc_mib=  374.8  allocs=   86149  (ms)

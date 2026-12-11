@@ -1,0 +1,31 @@
+throughput scaling per candidate (shared instance, random world cities, 1s budget per row, wall ns per query; available_parallelism=16)
+tzf-rs DefaultFinder threads= 1  ns_per_op=     113.4  ops_per_s=     8822116  scaling=  1.00x
+tzf-rs DefaultFinder threads= 2  ns_per_op=      58.0  ops_per_s=    17250245  scaling=  1.96x
+tzf-rs DefaultFinder threads= 4  ns_per_op=      29.4  ops_per_s=    33960593  scaling=  3.85x
+tzf-rs DefaultFinder threads= 8  ns_per_op=      14.6  ops_per_s=    68341027  scaling=  7.75x
+tzf-rs DefaultFinder threads=12  ns_per_op=       9.8  ops_per_s=   101535769  scaling= 11.51x
+tzf-rs DefaultFinder threads=16  ns_per_op=       8.5  ops_per_s=   118205886  scaling= 13.40x
+tzf-rs EmbeddedFinder threads= 1  ns_per_op=     308.9  ops_per_s=     3236850  scaling=  1.00x
+tzf-rs EmbeddedFinder threads= 2  ns_per_op=     156.7  ops_per_s=     6383602  scaling=  1.97x
+tzf-rs EmbeddedFinder threads= 4  ns_per_op=      80.0  ops_per_s=    12498829  scaling=  3.86x
+tzf-rs EmbeddedFinder threads= 8  ns_per_op=      40.0  ops_per_s=    24975124  scaling=  7.72x
+tzf-rs EmbeddedFinder threads=12  ns_per_op=      26.9  ops_per_s=    37184955  scaling= 11.49x
+tzf-rs EmbeddedFinder threads=16  ns_per_op=      23.4  ops_per_s=    42773831  scaling= 13.21x
+tz-search            threads= 1  ns_per_op=      90.1  ops_per_s=    11096305  scaling=  1.00x
+tz-search            threads= 2  ns_per_op=      45.9  ops_per_s=    21797869  scaling=  1.96x
+tz-search            threads= 4  ns_per_op=      23.3  ops_per_s=    42976570  scaling=  3.87x
+tz-search            threads= 8  ns_per_op=      11.6  ops_per_s=    86523111  scaling=  7.80x
+tz-search            threads=12  ns_per_op=       7.8  ops_per_s=   128766842  scaling= 11.60x
+tz-search            threads=16  ns_per_op=       6.7  ops_per_s=   149387795  scaling= 13.46x
+rtz (OSM)            threads= 1  ns_per_op=    1470.8  ops_per_s=      679890  scaling=  1.00x
+rtz (OSM)            threads= 2  ns_per_op=     739.2  ops_per_s=     1352746  scaling=  1.99x
+rtz (OSM)            threads= 4  ns_per_op=     377.6  ops_per_s=     2648502  scaling=  3.90x
+rtz (OSM)            threads= 8  ns_per_op=     187.5  ops_per_s=     5334204  scaling=  7.85x
+rtz (OSM)            threads=12  ns_per_op=     125.8  ops_per_s=     7950878  scaling= 11.69x
+rtz (OSM)            threads=16  ns_per_op=     110.6  ops_per_s=     9040342  scaling= 13.30x
+rtz (NED)            threads= 1  ns_per_op=     361.5  ops_per_s=     2766191  scaling=  1.00x
+rtz (NED)            threads= 2  ns_per_op=     183.1  ops_per_s=     5460803  scaling=  1.97x
+rtz (NED)            threads= 4  ns_per_op=      93.6  ops_per_s=    10687850  scaling=  3.86x
+rtz (NED)            threads= 8  ns_per_op=      46.9  ops_per_s=    21330471  scaling=  7.71x
+rtz (NED)            threads=12  ns_per_op=      31.7  ops_per_s=    31524653  scaling= 11.40x
+rtz (NED)            threads=16  ns_per_op=      28.3  ops_per_s=    35331244  scaling= 12.77x
