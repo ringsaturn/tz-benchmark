@@ -10,6 +10,11 @@
 // that scales perfectly halves it every time the thread count doubles.
 // "scaling" is the throughput ratio relative to one goroutine.
 //
+// Each candidate answers a batch of untimed queries first. A candidate that
+// loads its data on the first lookup (go-tz does from v2.2.10) would
+// otherwise spend most of the one-goroutine budget loading, and every
+// scaling figure derived from that row would be inflated.
+//
 // A candidate whose per-query cost stays flat as threads grow serializes its
 // queries on some shared state (a mutex, a shared scratch buffer, a lock in
 // the allocator); one that scales sub-linearly past the performance-core
@@ -58,6 +63,17 @@ func threadCounts() []int {
 		}
 	}
 	return append(out, max)
+}
+
+// warm issues untimed queries so that one-time initialization happens before
+// the first timed row.
+func warm(fn lookup, cities []*gocitiesjson.City) {
+	r := rand.New(rand.NewSource(0))
+	n := len(cities)
+	for i := 0; i < 256; i++ {
+		c := cities[r.Intn(n)]
+		_ = fn(c.Lng, c.Lat)
+	}
 }
 
 func run(fn lookup, threads int, cities []*gocitiesjson.City) (nsPerOp float64) {
@@ -125,6 +141,7 @@ func main() {
 	fmt.Printf("throughput scaling per candidate (shared instance, random world cities, %s budget per row, wall ns per query; NumCPU=%d)\n",
 		budget, runtime.NumCPU())
 	for _, c := range candidates {
+		warm(c.fn, cities)
 		var base float64
 		for _, n := range counts {
 			ns := run(c.fn, n, cities)
