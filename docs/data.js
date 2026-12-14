@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797211012297,
+  "lastUpdate": 1797211153122,
   "repoUrl": "https://github.com/ringsaturn/tz-benchmark",
   "entries": {
     "Python Library Benchmark": [
@@ -148793,6 +148793,124 @@ window.BENCHMARK_DATA = {
             "name": "benches_tz_crates::bench_zone_detect_random_edge_city",
             "value": 584543.68,
             "range": "± 139713.04",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Han Xiao",
+            "username": "ringsaturn",
+            "email": "ringsaturn.me@gmail.com"
+          },
+          "committer": {
+            "name": "Han Xiao",
+            "username": "ringsaturn",
+            "email": "ringsaturn.me@gmail.com"
+          },
+          "id": "a7d430024b743be447010ad604209ab3de6baf1a",
+          "message": "Regenerate README and figure data from the 2026-12-12 snapshot (tzf 2.3.1, tzf-dist 2026f-fix1)\n\nThe snapshot ran with tzf 2.3.1, tzf-rs 2.3.1 and tzfpy 2.2.0, all on\ntzf-dist 0.0.2026-f-fix1.\n\nThe Go and Rust bar data now read the 2026-12-12 snapshot; they still\nread the 2026-10-11 one, because the default paths in\ngenerate_figure_data.py were not moved for the 2026-11-01 snapshot.\nThe README showed the 2026-09-11 results and now shows this snapshot.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01E5VqihGFJTcb9xRJ6CWGVr",
+          "timestamp": "2026-12-11T15:49:00Z",
+          "url": "https://github.com/ringsaturn/tz-benchmark/commit/a7d430024b743be447010ad604209ab3de6baf1a"
+        },
+        "date": 1797211152612,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "benches_tz_crates::bench_rtz_get_timezone_ned_random_city",
+            "value": 451.61,
+            "range": "± 58.73",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_rtz_get_timezone_ned_random_edge_city",
+            "value": 797.24,
+            "range": "± 72.48",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_rtz_get_timezone_osm_random_city",
+            "value": 1749.3,
+            "range": "± 133.53",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_rtz_get_timezone_osm_random_edge_city",
+            "value": 3457.66,
+            "range": "± 263.46",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_spatialtime_ned",
+            "value": 78451.81,
+            "range": "± 5512.69",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_spatialtime_ned_random_edge_city",
+            "value": 71984.19,
+            "range": "± 8505.53",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_spatialtime_osm",
+            "value": 2793143.1,
+            "range": "± 1267074.17",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_spatialtime_osm_random_edge_city",
+            "value": 2874790.83,
+            "range": "± 1506490.25",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_tz_search_lookup_random_city",
+            "value": 148.63,
+            "range": "± 91.11",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_tz_search_lookup_random_edge_city",
+            "value": 102.47,
+            "range": "± 6.79",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_tzf_default_finder_random_city",
+            "value": 141.43,
+            "range": "± 33.66",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_tzf_default_finder_random_edge_city",
+            "value": 397.25,
+            "range": "± 38.04",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_tzf_embedded_finder_random_city",
+            "value": 384.72,
+            "range": "± 84.13",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_tzf_embedded_finder_random_edge_city",
+            "value": 782.38,
+            "range": "± 51.16",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_zone_detect_random_city",
+            "value": 473639.03,
+            "range": "± 134088.75",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "benches_tz_crates::bench_zone_detect_random_edge_city",
+            "value": 558813.62,
+            "range": "± 185716.17",
             "unit": "ns/iter"
           }
         ]
