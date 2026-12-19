@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797211153122,
+  "lastUpdate": 1797687049893,
   "repoUrl": "https://github.com/ringsaturn/tz-benchmark",
   "entries": {
     "Python Library Benchmark": [
@@ -16252,6 +16252,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 9.383290398118228e-7",
             "extra": "mean: 2.6971358691309972 usec\nrounds: 49452"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8c90ac7a82830cd61119164203edc997ff241539",
+          "message": "Bump the dependencies group across 1 directory with 4 updates (#244)\n\nBumps the dependencies group with 4 updates in the /rust directory: [serde](https://github.com/serde-rs/serde), [serde_json](https://github.com/serde-rs/json), [rand](https://github.com/rust-random/rand) and [chrono](https://github.com/chronotope/chrono).\n\n\nUpdates `serde` from 1.0.229 to 1.0.230\n- [Release notes](https://github.com/serde-rs/serde/releases)\n- [Commits](https://github.com/serde-rs/serde/compare/v1.0.229...v1.0.230)\n\nUpdates `serde_json` from 1.0.154 to 1.0.157\n- [Release notes](https://github.com/serde-rs/json/releases)\n- [Commits](https://github.com/serde-rs/json/compare/v1.0.154...v1.0.157)\n\nUpdates `rand` from 0.10.4 to 0.10.5\n- [Release notes](https://github.com/rust-random/rand/releases)\n- [Changelog](https://github.com/rust-random/rand/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/rust-random/rand/compare/0.10.4...0.10.5)\n\nUpdates `chrono` from 0.4.45 to 0.4.46\n- [Release notes](https://github.com/chronotope/chrono/releases)\n- [Changelog](https://github.com/chronotope/chrono/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/chronotope/chrono/commits)\n\n---\nupdated-dependencies:\n- dependency-name: serde\n  dependency-version: 1.0.230\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dependencies\n- dependency-name: serde_json\n  dependency-version: 1.0.157\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dependencies\n- dependency-name: rand\n  dependency-version: 0.10.5\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dependencies\n- dependency-name: chrono\n  dependency-version: 0.4.46\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dependencies\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-19T15:30:23+02:00",
+          "tree_id": "8d63221ca34f82dfdf578ccaa1428fd5fa65e7ba",
+          "url": "https://github.com/ringsaturn/tz-benchmark/commit/8c90ac7a82830cd61119164203edc997ff241539"
+        },
+        "date": 1797687049389,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tz_test.py::test_timezonefinder_random_city",
+            "value": 351916.956514773,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000018796252288889264",
+            "extra": "mean: 2.8415794734745083 usec\nrounds: 11205"
+          },
+          {
+            "name": "tz_test.py::test_timezonefinder_random_edge_city",
+            "value": 201764.00810319808,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002006292619885213",
+            "extra": "mean: 4.956285362295741 usec\nrounds: 46271"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_cities",
+            "value": 979007.2100240709,
+            "unit": "iter/sec",
+            "range": "stddev: 6.210950132526349e-7",
+            "extra": "mean: 1.0214429370498843 usec\nrounds: 49165"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_edge_cities",
+            "value": 638421.1707274873,
+            "unit": "iter/sec",
+            "range": "stddev: 6.939881150006805e-7",
+            "extra": "mean: 1.566364096072331 usec\nrounds: 112322"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_cities",
+            "value": 802251.7141859296,
+            "unit": "iter/sec",
+            "range": "stddev: 8.32868226924421e-7",
+            "extra": "mean: 1.2464915715571039 usec\nrounds: 36009"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_edge_cities",
+            "value": 445600.7180277335,
+            "unit": "iter/sec",
+            "range": "stddev: 8.255313078652415e-7",
+            "extra": "mean: 2.244161554375596 usec\nrounds: 66213"
           }
         ]
       }
