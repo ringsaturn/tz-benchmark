@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797815759806,
+  "lastUpdate": 1798231122184,
   "repoUrl": "https://github.com/ringsaturn/tz-benchmark",
   "entries": {
     "Python Library Benchmark": [
@@ -16382,6 +16382,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 6.266038046262389e-7",
             "extra": "mean: 1.5936102370070004 usec\nrounds: 69532"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2f9ee13b54e56007b031e586ec079e2020b2f3ff",
+          "message": "Bump libc from 0.2.191 to 0.2.192 in /rust in the dependencies group (#245)\n\nBumps the dependencies group in /rust with 1 update: [libc](https://github.com/rust-lang/libc).\n\n\nUpdates `libc` from 0.2.191 to 0.2.192\n- [Release notes](https://github.com/rust-lang/libc/releases)\n- [Changelog](https://github.com/rust-lang/libc/blob/0.2.192/CHANGELOG.md)\n- [Commits](https://github.com/rust-lang/libc/compare/0.2.191...0.2.192)\n\n---\nupdated-dependencies:\n- dependency-name: libc\n  dependency-version: 0.2.192\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dependencies\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-25T21:38:11+01:00",
+          "tree_id": "1944aba16d9024b7f5574af9213f04bc9688e045",
+          "url": "https://github.com/ringsaturn/tz-benchmark/commit/2f9ee13b54e56007b031e586ec079e2020b2f3ff"
+        },
+        "date": 1798231121625,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tz_test.py::test_timezonefinder_random_city",
+            "value": 300985.2248390437,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021131741365522152",
+            "extra": "mean: 3.3224222236648484 usec\nrounds: 14606"
+          },
+          {
+            "name": "tz_test.py::test_timezonefinder_random_edge_city",
+            "value": 169876.07900855952,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000024638526453465147",
+            "extra": "mean: 5.886643992704901 usec\nrounds: 39252"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_cities",
+            "value": 846629.2728529676,
+            "unit": "iter/sec",
+            "range": "stddev: 7.072523988703654e-7",
+            "extra": "mean: 1.1811545289831575 usec\nrounds: 29742"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_random_edge_cities",
+            "value": 652713.1550511473,
+            "unit": "iter/sec",
+            "range": "stddev: 6.831301212085789e-7",
+            "extra": "mean: 1.5320665628711572 usec\nrounds: 150309"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_cities",
+            "value": 703673.9175375239,
+            "unit": "iter/sec",
+            "range": "stddev: 9.002728916297268e-7",
+            "extra": "mean: 1.4211127840285118 usec\nrounds: 43304"
+          },
+          {
+            "name": "tz_test.py::test_tzfpy_full_random_edge_cities",
+            "value": 421400.4027400472,
+            "unit": "iter/sec",
+            "range": "stddev: 9.244674890942119e-7",
+            "extra": "mean: 2.3730399721921445 usec\nrounds: 69123"
           }
         ]
       }
